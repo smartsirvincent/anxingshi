@@ -9,3 +9,5 @@
 只供娛樂與學習，不是命理諮詢。結果頁的「你的命盤解讀」是古書說法的白話改寫，當作趣味參考，不要拿來做健康、財務、感情的決定。
 
 製作過程（教學影片）：https://www.youtube.com/watch?v=bNRFlDOZNh8
+
+教學簡報（35 頁，十句指令都能複製）：https://smartsirvincent.github.io/anxingshi/deck/
